@@ -1,6 +1,6 @@
-# Never Pause — weneverpause.com
+# NeverPause — weneverpause.com
 
-The pre-launch landing page for Never Pause.
+The pre-launch landing page for NeverPause.
 
 - `index.html` is the whole site (one page, no build step).
 - Netlify publishes this repo automatically: every change pushed to `main` goes live at weneverpause.com in about a minute.
